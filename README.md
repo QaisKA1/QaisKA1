@@ -302,369 +302,188 @@ I enjoy understanding how systems work, identifying weaknesses, investigating su
 ### PROGRAMMING & DEVELOPMENT
 
 <div align="center">
-<sub>LANGUAGES · SCRIPTING · BACKEND · DEV TOOLS</sub>
+
+<img src="https://skillicons.dev/icons?i=python,bash,js,html,css,django,java,lua,powershell,git,github,flask,fastapi,nodejs" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/BATCH-4D4D4D?style=for-the-badge&logo=windowsterminal&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST%20APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+<img src="https://img.shields.io/badge/REGEX-6E56CF?style=for-the-badge"/>
+
 </div>
-
-<table>
-<tr>
-<td width="50%" valign="top" align="center">
-
-<b><sub>LANGUAGES</sub></b>
-<br/>
-<img src="https://img.shields.io/badge/Python-123C69?style=flat-square&labelColor=123C69&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-123C69?style=flat-square&labelColor=123C69&logo=javascript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-123C69?style=flat-square&labelColor=123C69&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Lua-123C69?style=flat-square&labelColor=123C69&logo=lua&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-123C69?style=flat-square&labelColor=123C69&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML5-123C69?style=flat-square&labelColor=123C69&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-123C69?style=flat-square&labelColor=123C69&logo=css3&logoColor=white"/>
-
-</td>
-<td width="50%" valign="top" align="center">
-
-<b><sub>SCRIPTING & AUTOMATION</sub></b>
-<br/>
-<img src="https://img.shields.io/badge/Bash-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=gnubash&logoColor=white"/>
-<img src="https://img.shields.io/badge/PowerShell-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=powershell&logoColor=white"/>
-<img src="https://img.shields.io/badge/Batch-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=windowsterminal&logoColor=white"/>
-<img src="https://img.shields.io/badge/Regex-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=regex&logoColor=white"/>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center">
-
-<b><sub>BACKEND & APIs</sub></b>
-<br/>
-<img src="https://img.shields.io/badge/Django-123C69?style=flat-square&labelColor=123C69&logo=django&logoColor=white"/>
-<img src="https://img.shields.io/badge/Flask-123C69?style=flat-square&labelColor=123C69&logo=flask&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-123C69?style=flat-square&labelColor=123C69&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Node.js-123C69?style=flat-square&labelColor=123C69&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/REST%20APIs-123C69?style=flat-square&labelColor=123C69&logo=postman&logoColor=white"/>
-
-</td>
-<td width="50%" valign="top" align="center">
-
-<b><sub>DEV TOOLS</sub></b>
-<br/>
-<img src="https://img.shields.io/badge/Git-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=github&logoColor=white"/>
-
-</td>
-</tr>
-</table>
 
 ### NETWORKING & INFRASTRUCTURE
 
 <div align="center">
-<sub>SYSTEMS · VIRTUALIZATION · NETWORK HARDWARE · HARDENING · CLOUD</sub>
+
+<img src="https://skillicons.dev/icons?i=linux,windows,ubuntu,debian,kali,docker,nginx,apache,cloudflare,proxmox,aws,azure,gcp,ansible,grafana" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/CISCO-049FD9?style=for-the-badge&logo=cisco&logoColor=white"/>
+<img src="https://img.shields.io/badge/MIKROTIK-293239?style=for-the-badge&logo=mikrotik&logoColor=white"/>
+<img src="https://img.shields.io/badge/PFSENSE-212121?style=for-the-badge&logo=pfsense&logoColor=white"/>
+<img src="https://img.shields.io/badge/FORTINET-EE3124?style=for-the-badge&logo=fortinet&logoColor=white"/>
+<img src="https://img.shields.io/badge/UBIQUITI%20UNIFI-0559C9?style=for-the-badge&logo=ubiquiti&logoColor=white"/>
+<img src="https://img.shields.io/badge/TP--LINK-4ACBD6?style=for-the-badge&logo=tplink&logoColor=black"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/VMWARE-607078?style=for-the-badge&logo=vmware&logoColor=white"/>
+<img src="https://img.shields.io/badge/HYPER--V-0078D4?style=for-the-badge&logo=microsoft&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIRTUALBOX-21416B?style=for-the-badge&logo=virtualbox&logoColor=white"/>
+<img src="https://img.shields.io/badge/WINDOWS%20SERVER-0078D4?style=for-the-badge&logo=windows&logoColor=white"/>
+<img src="https://img.shields.io/badge/IIS-5E5E5E?style=for-the-badge&logo=microsoft&logoColor=white"/>
+<img src="https://img.shields.io/badge/DOCKER%20COMPOSE-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/WIREGUARD-88171A?style=for-the-badge&logo=wireguard&logoColor=white"/>
+<img src="https://img.shields.io/badge/OPENVPN-EA7E20?style=for-the-badge&logo=openvpn&logoColor=white"/>
+<img src="https://img.shields.io/badge/TAILSCALE-242424?style=for-the-badge&logo=tailscale&logoColor=white"/>
+<img src="https://img.shields.io/badge/UFW%20%2F%20IPTABLES-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"/>
+<img src="https://img.shields.io/badge/FAIL2BAN-333333?style=for-the-badge&logo=linux&logoColor=white"/>
+<img src="https://img.shields.io/badge/LET%27S%20ENCRYPT-003A70?style=for-the-badge&logo=letsencrypt&logoColor=white"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/PACKET%20TRACER-049FD9?style=for-the-badge&logo=cisco&logoColor=white"/>
+<img src="https://img.shields.io/badge/GNS3-5C5C5C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/EVE--NG-1F6FB2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ZABBIX-CC2936?style=for-the-badge&logo=zabbix&logoColor=white"/>
+
 </div>
-
-<table>
-<tr>
-<td width="50%" valign="top" align="center">
-
-<b><sub>OPERATING SYSTEMS</sub></b>
-<br/>
-<img src="https://img.shields.io/badge/Linux-123C69?style=flat-square&labelColor=123C69&logo=linux&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kali%20Linux-123C69?style=flat-square&labelColor=123C69&logo=kalilinux&logoColor=white"/>
-<img src="https://img.shields.io/badge/Ubuntu-123C69?style=flat-square&labelColor=123C69&logo=ubuntu&logoColor=white"/>
-<img src="https://img.shields.io/badge/Debian-123C69?style=flat-square&labelColor=123C69&logo=debian&logoColor=white"/>
-<img src="https://img.shields.io/badge/Windows-123C69?style=flat-square&labelColor=123C69&logo=windows&logoColor=white"/>
-<img src="https://img.shields.io/badge/Windows%20Server-123C69?style=flat-square&labelColor=123C69&logo=windows&logoColor=white"/>
-
-</td>
-<td width="50%" valign="top" align="center">
-
-<b><sub>VIRTUALIZATION & CONTAINERS</sub></b>
-<br/>
-<img src="https://img.shields.io/badge/Proxmox-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=proxmox&logoColor=white"/>
-<img src="https://img.shields.io/badge/VMware-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=vmware&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hyper--V-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=microsoft&logoColor=white"/>
-<img src="https://img.shields.io/badge/VirtualBox-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=virtualbox&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker%20Compose-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=docker&logoColor=white"/>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center">
-
-<b><sub>WEB SERVERS & EDGE</sub></b>
-<br/>
-<img src="https://img.shields.io/badge/Nginx-123C69?style=flat-square&labelColor=123C69&logo=nginx&logoColor=white"/>
-<img src="https://img.shields.io/badge/Apache-123C69?style=flat-square&labelColor=123C69&logo=apache&logoColor=white"/>
-<img src="https://img.shields.io/badge/IIS-123C69?style=flat-square&labelColor=123C69&logo=microsoft&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cloudflare-123C69?style=flat-square&labelColor=123C69&logo=cloudflare&logoColor=white"/>
-<img src="https://img.shields.io/badge/Let%27s%20Encrypt-123C69?style=flat-square&labelColor=123C69&logo=letsencrypt&logoColor=white"/>
-
-</td>
-<td width="50%" valign="top" align="center">
-
-<b><sub>NETWORK HARDWARE</sub></b>
-<br/>
-<img src="https://img.shields.io/badge/Cisco-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=cisco&logoColor=white"/>
-<img src="https://img.shields.io/badge/MikroTik-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=mikrotik&logoColor=white"/>
-<img src="https://img.shields.io/badge/Fortinet-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=fortinet&logoColor=white"/>
-<img src="https://img.shields.io/badge/Ubiquiti%20UniFi-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=ubiquiti&logoColor=white"/>
-<img src="https://img.shields.io/badge/TP--Link-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=tplink&logoColor=white"/>
-<img src="https://img.shields.io/badge/pfSense-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=pfsense&logoColor=white"/>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center">
-
-<b><sub>HARDENING & VPN</sub></b>
-<br/>
-<img src="https://img.shields.io/badge/UFW%20%2F%20iptables-123C69?style=flat-square&labelColor=123C69&logo=linux&logoColor=white"/>
-<img src="https://img.shields.io/badge/Fail2ban-123C69?style=flat-square&labelColor=123C69&logo=linux&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenVPN-123C69?style=flat-square&labelColor=123C69&logo=openvpn&logoColor=white"/>
-<img src="https://img.shields.io/badge/WireGuard-123C69?style=flat-square&labelColor=123C69&logo=wireguard&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailscale-123C69?style=flat-square&labelColor=123C69&logo=tailscale&logoColor=white"/>
-
-</td>
-<td width="50%" valign="top" align="center">
-
-<b><sub>SIMULATION, MONITORING & AUTOMATION</sub></b>
-<br/>
-<img src="https://img.shields.io/badge/Packet%20Tracer-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=cisco&logoColor=white"/>
-<img src="https://img.shields.io/badge/GNS3-4B3FA8?style=flat-square&labelColor=4B3FA8"/>
-<img src="https://img.shields.io/badge/EVE--NG-4B3FA8?style=flat-square&labelColor=4B3FA8"/>
-<img src="https://img.shields.io/badge/Zabbix-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=zabbix&logoColor=white"/>
-<img src="https://img.shields.io/badge/Ansible-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=ansible&logoColor=white"/>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center">
-
-<b><sub>CLOUD</sub></b>
-<br/>
-<img src="https://img.shields.io/badge/AWS-123C69?style=flat-square&labelColor=123C69&logo=amazonwebservices&logoColor=white"/>
-<img src="https://img.shields.io/badge/Azure-123C69?style=flat-square&labelColor=123C69&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/GCP-123C69?style=flat-square&labelColor=123C69&logo=googlecloud&logoColor=white"/>
-
-</td>
-<td width="50%"></td>
-</tr>
-</table>
-
-### NETWORK ANALYSIS & RECONNAISSANCE
-
-<div align="center">
-<sub>SCANNING · OSINT · TRAFFIC ANALYSIS · VULNERABILITY ASSESSMENT · THREAT INTEL</sub>
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top" align="center">
-
-<b><sub>SCANNING & ENUMERATION</sub></b>
-<br/>
-<img src="https://img.shields.io/badge/Nmap-123C69?style=flat-square&labelColor=123C69&logo=nmap&logoColor=white"/>
-<img src="https://img.shields.io/badge/Masscan-123C69?style=flat-square&labelColor=123C69"/>
-<img src="https://img.shields.io/badge/Netcat-123C69?style=flat-square&labelColor=123C69&logo=gnometerminal&logoColor=white"/>
-<img src="https://img.shields.io/badge/Nikto-123C69?style=flat-square&labelColor=123C69"/>
-
-</td>
-<td width="50%" valign="top" align="center">
-
-<b><sub>VULNERABILITY ASSESSMENT</sub></b>
-<br/>
-<img src="https://img.shields.io/badge/Nessus-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=tenable&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenVAS-4B3FA8?style=flat-square&labelColor=4B3FA8"/>
-<img src="https://img.shields.io/badge/Metasploit-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=metasploit&logoColor=white"/>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center">
-
-<b><sub>OSINT & ATTACK SURFACE</sub></b>
-<br/>
-<img src="https://img.shields.io/badge/Shodan-123C69?style=flat-square&labelColor=123C69&logo=shodan&logoColor=white"/>
-<img src="https://img.shields.io/badge/Censys-123C69?style=flat-square&labelColor=123C69"/>
-<img src="https://img.shields.io/badge/Amass-123C69?style=flat-square&labelColor=123C69"/>
-<img src="https://img.shields.io/badge/subfinder-123C69?style=flat-square&labelColor=123C69"/>
-<img src="https://img.shields.io/badge/httpx-123C69?style=flat-square&labelColor=123C69"/>
-<img src="https://img.shields.io/badge/theHarvester-123C69?style=flat-square&labelColor=123C69"/>
-<img src="https://img.shields.io/badge/Recon--ng-123C69?style=flat-square&labelColor=123C69"/>
-<img src="https://img.shields.io/badge/SpiderFoot-123C69?style=flat-square&labelColor=123C69"/>
-<img src="https://img.shields.io/badge/Maltego-123C69?style=flat-square&labelColor=123C69&logo=maltego&logoColor=white"/>
-
-</td>
-<td width="50%" valign="top" align="center">
-
-<b><sub>TRAFFIC & DNS ANALYSIS</sub></b>
-<br/>
-<img src="https://img.shields.io/badge/Wireshark-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=wireshark&logoColor=white"/>
-<img src="https://img.shields.io/badge/tcpdump-4B3FA8?style=flat-square&labelColor=4B3FA8"/>
-<img src="https://img.shields.io/badge/dig-4B3FA8?style=flat-square&labelColor=4B3FA8"/>
-<img src="https://img.shields.io/badge/nslookup-4B3FA8?style=flat-square&labelColor=4B3FA8"/>
-<img src="https://img.shields.io/badge/whois-4B3FA8?style=flat-square&labelColor=4B3FA8"/>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center">
-
-<b><sub>THREAT INTELLIGENCE</sub></b>
-<br/>
-<img src="https://img.shields.io/badge/VirusTotal-123C69?style=flat-square&labelColor=123C69&logo=virustotal&logoColor=white"/>
-<img src="https://img.shields.io/badge/URLScan-123C69?style=flat-square&labelColor=123C69"/>
-<img src="https://img.shields.io/badge/Any.run-123C69?style=flat-square&labelColor=123C69"/>
-<img src="https://img.shields.io/badge/MXToolbox-123C69?style=flat-square&labelColor=123C69"/>
-
-</td>
-<td width="50%" valign="top" align="center">
-
-<b><sub>SEARCH & ARCHIVES</sub></b>
-<br/>
-<img src="https://img.shields.io/badge/Google%20Dorking-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=google&logoColor=white"/>
-<img src="https://img.shields.io/badge/Wayback%20Machine-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=internetarchive&logoColor=white"/>
-
-</td>
-</tr>
-</table>
 
 ### WEB SECURITY & VULNERABILITY ASSESSMENT
 
 <div align="center">
-<sub>PROXIES · SCANNING · FUZZING · DISCOVERY</sub>
+
+<img src="https://img.shields.io/badge/BURP%20SUITE-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
+<img src="https://img.shields.io/badge/OWASP%20ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white"/>
+<img src="https://img.shields.io/badge/CAIDO-0B8A8A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/POSTMAN-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/SQLMAP-111827?style=for-the-badge&logo=databricks&logoColor=white"/>
+<img src="https://img.shields.io/badge/NUCLEI-6E56CF?style=for-the-badge&logo=target&logoColor=white"/>
+<img src="https://img.shields.io/badge/DALFOX-4B3FA8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/WPSCAN-3B3B3B?style=for-the-badge&logo=wordpress&logoColor=white"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/FFUF-00D9FF?style=for-the-badge&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/GOBUSTER-333333?style=for-the-badge&logo=gnu&logoColor=white"/>
+<img src="https://img.shields.io/badge/ARJUN-2E7D32?style=for-the-badge"/>
+
 </div>
 
-<table>
-<tr>
-<td width="50%" valign="top" align="center">
+### NETWORK ANALYSIS & RECONNAISSANCE
 
-<b><sub>PROXY & MANUAL TESTING</sub></b>
+<div align="center">
+
+<img src="https://img.shields.io/badge/NMAP-214478?style=for-the-badge&logo=linux&logoColor=white"/>
+<img src="https://img.shields.io/badge/WIRESHARK-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
+<img src="https://img.shields.io/badge/MASSCAN-333333?style=for-the-badge&logo=linux&logoColor=white"/>
+<img src="https://img.shields.io/badge/NETCAT-555555?style=for-the-badge&logo=gnometerminal&logoColor=white"/>
+<img src="https://img.shields.io/badge/TCPDUMP-444444?style=for-the-badge"/>
+
 <br/>
-<img src="https://img.shields.io/badge/Burp%20Suite-123C69?style=flat-square&labelColor=123C69&logo=burpsuite&logoColor=white"/>
-<img src="https://img.shields.io/badge/OWASP%20ZAP-123C69?style=flat-square&labelColor=123C69&logo=owasp&logoColor=white"/>
-<img src="https://img.shields.io/badge/Caido-123C69?style=flat-square&labelColor=123C69"/>
-<img src="https://img.shields.io/badge/Postman-123C69?style=flat-square&labelColor=123C69&logo=postman&logoColor=white"/>
 
-</td>
-<td width="50%" valign="top" align="center">
+<img src="https://img.shields.io/badge/SHODAN-EF4141?style=for-the-badge&logo=shodan&logoColor=white"/>
+<img src="https://img.shields.io/badge/CENSYS-1F3A5F?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AMASS-6C63FF?style=for-the-badge&logo=linux&logoColor=white"/>
+<img src="https://img.shields.io/badge/SUBFINDER-2B2D42?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/HTTPX-3A506B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/THEHARVESTER-5C4B8A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RECON--NG-2F4F4F?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SPIDERFOOT-7A3E3E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MALTEGO-2F6B3A?style=for-the-badge&logo=maltego&logoColor=white"/>
 
-<b><sub>SCANNING & EXPLOITATION</sub></b>
 <br/>
-<img src="https://img.shields.io/badge/sqlmap-4B3FA8?style=flat-square&labelColor=4B3FA8"/>
-<img src="https://img.shields.io/badge/Nuclei-4B3FA8?style=flat-square&labelColor=4B3FA8"/>
-<img src="https://img.shields.io/badge/Dalfox-4B3FA8?style=flat-square&labelColor=4B3FA8"/>
-<img src="https://img.shields.io/badge/WPScan-4B3FA8?style=flat-square&labelColor=4B3FA8"/>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center">
+<img src="https://img.shields.io/badge/DIG-444444?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/NSLOOKUP-444444?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/WHOIS-444444?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/GOOGLE%20DORKING-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+<img src="https://img.shields.io/badge/WAYBACK%20MACHINE-666666?style=for-the-badge&logo=internetarchive&logoColor=white"/>
 
-<b><sub>DISCOVERY & FUZZING</sub></b>
 <br/>
-<img src="https://img.shields.io/badge/ffuf-123C69?style=flat-square&labelColor=123C69"/>
-<img src="https://img.shields.io/badge/Gobuster-123C69?style=flat-square&labelColor=123C69"/>
-<img src="https://img.shields.io/badge/Arjun-123C69?style=flat-square&labelColor=123C69"/>
 
-</td>
-<td width="50%"></td>
-</tr>
-</table>
+<img src="https://img.shields.io/badge/NESSUS-00C1DE?style=for-the-badge&logo=tenable&logoColor=black"/>
+<img src="https://img.shields.io/badge/OPENVAS-6CC24A?style=for-the-badge&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/NIKTO-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/METASPLOIT-2596CD?style=for-the-badge&logo=metasploit&logoColor=white"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/VIRUSTOTAL-394EFF?style=for-the-badge&logo=virustotal&logoColor=white"/>
+<img src="https://img.shields.io/badge/URLSCAN-1A1A2E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ANY.RUN-0A4D8C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MXTOOLBOX-E8590C?style=for-the-badge"/>
+
+</div>
 
 ### SECURITY MONITORING & DIGITAL FORENSICS
 
 <div align="center">
-<sub>SIEM · INCIDENT RESPONSE · FORENSICS · MALWARE ANALYSIS</sub>
+
+<img src="https://img.shields.io/badge/WAZUH-0266C8?style=for-the-badge&logo=wazuh&logoColor=white"/>
+<img src="https://img.shields.io/badge/ELASTIC%20SECURITY-005571?style=for-the-badge&logo=elastic&logoColor=white"/>
+<img src="https://img.shields.io/badge/MICROSOFT%20SENTINEL-0078D4?style=for-the-badge&logo=microsoft&logoColor=white"/>
+<img src="https://img.shields.io/badge/SPLUNK-000000?style=for-the-badge&logo=splunk&logoColor=white"/>
+<img src="https://img.shields.io/badge/IBM%20QRADAR-054ADA?style=for-the-badge&logo=ibm&logoColor=white"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/THEHIVE-F5A623?style=for-the-badge&logo=thehive&logoColor=black"/>
+<img src="https://img.shields.io/badge/CROWDSTRIKE-E01F3D?style=for-the-badge&logo=crowdstrike&logoColor=white"/>
+<img src="https://img.shields.io/badge/VELOCIRAPTOR-2D6A4F?style=for-the-badge"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/AUTOPSY-333333?style=for-the-badge&logo=files&logoColor=white"/>
+<img src="https://img.shields.io/badge/VOLATILITY-6A5ACD?style=for-the-badge&logo=linux&logoColor=white"/>
+<img src="https://img.shields.io/badge/FTK%20IMAGER-444444?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/EXIFTOOL-555555?style=for-the-badge&logo=imagemagick&logoColor=white"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/GHIDRA-8B0000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/IDA%20PRO-1F1F1F?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/YARA-7B2D8E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CYBERCHEF-5CB85C?style=for-the-badge"/>
+
 </div>
-
-<table>
-<tr>
-<td width="50%" valign="top" align="center">
-
-<b><sub>SIEM & SOC</sub></b>
-<br/>
-<img src="https://img.shields.io/badge/Wazuh-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=wazuh&logoColor=white"/>
-<img src="https://img.shields.io/badge/Elastic%20Security-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=elastic&logoColor=white"/>
-<img src="https://img.shields.io/badge/Microsoft%20Sentinel-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=microsoft&logoColor=white"/>
-<img src="https://img.shields.io/badge/Splunk-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=splunk&logoColor=white"/>
-<img src="https://img.shields.io/badge/IBM%20QRadar-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=ibm&logoColor=white"/>
-
-</td>
-<td width="50%" valign="top" align="center">
-
-<b><sub>INCIDENT RESPONSE & EDR</sub></b>
-<br/>
-<img src="https://img.shields.io/badge/TheHive-123C69?style=flat-square&labelColor=123C69"/>
-<img src="https://img.shields.io/badge/CrowdStrike-123C69?style=flat-square&labelColor=123C69&logo=crowdstrike&logoColor=white"/>
-<img src="https://img.shields.io/badge/Velociraptor-123C69?style=flat-square&labelColor=123C69"/>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center">
-
-<b><sub>DIGITAL FORENSICS</sub></b>
-<br/>
-<img src="https://img.shields.io/badge/Autopsy-4B3FA8?style=flat-square&labelColor=4B3FA8"/>
-<img src="https://img.shields.io/badge/Volatility-4B3FA8?style=flat-square&labelColor=4B3FA8"/>
-<img src="https://img.shields.io/badge/FTK%20Imager-4B3FA8?style=flat-square&labelColor=4B3FA8"/>
-<img src="https://img.shields.io/badge/ExifTool-4B3FA8?style=flat-square&labelColor=4B3FA8"/>
-
-</td>
-<td width="50%" valign="top" align="center">
-
-<b><sub>MALWARE & REVERSE ENGINEERING</sub></b>
-<br/>
-<img src="https://img.shields.io/badge/Ghidra-123C69?style=flat-square&labelColor=123C69"/>
-<img src="https://img.shields.io/badge/IDA%20Pro-123C69?style=flat-square&labelColor=123C69"/>
-<img src="https://img.shields.io/badge/YARA-123C69?style=flat-square&labelColor=123C69"/>
-<img src="https://img.shields.io/badge/CyberChef-123C69?style=flat-square&labelColor=123C69"/>
-
-</td>
-</tr>
-</table>
 
 ### DATABASES
 
 <div align="center">
-<sub>RELATIONAL · NOSQL · SECURITY</sub>
-<br/><br/>
-<img src="https://img.shields.io/badge/MySQL-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQLite-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=sqlite&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=mongodb&logoColor=white"/>
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb" />
+
+
 
 </div>
 
 ### AI & LLM ENGINEERING
 
 <div align="center">
-<sub>LOCAL MODELS · FRAMEWORKS · MODEL APIs</sub>
+
+<img src="https://img.shields.io/badge/OLLAMA-000000?style=for-the-badge&logo=ollama&logoColor=white"/>
+<img src="https://img.shields.io/badge/LOCAL%20LLMs-8B7CFF?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/HUGGING%20FACE-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/LANGCHAIN-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/OPENAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/ANTHROPIC%20API-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
+<img src="https://img.shields.io/badge/GEMINI%20API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+
 </div>
-
-<table>
-<tr>
-<td width="50%" valign="top" align="center">
-
-<b><sub>LOCAL & OPEN MODELS</sub></b>
-<br/>
-<img src="https://img.shields.io/badge/Ollama-123C69?style=flat-square&labelColor=123C69&logo=ollama&logoColor=white"/>
-<img src="https://img.shields.io/badge/Local%20LLMs-123C69?style=flat-square&labelColor=123C69"/>
-<img src="https://img.shields.io/badge/Hugging%20Face-123C69?style=flat-square&labelColor=123C69&logo=huggingface&logoColor=white"/>
-
-</td>
-<td width="50%" valign="top" align="center">
-
-<b><sub>FRAMEWORKS & APIs</sub></b>
-<br/>
-<img src="https://img.shields.io/badge/LangChain-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenAI%20API-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Anthropic%20API-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=anthropic&logoColor=white"/>
-<img src="https://img.shields.io/badge/Gemini%20API-4B3FA8?style=flat-square&labelColor=4B3FA8&logo=googlegemini&logoColor=white"/>
-
-</td>
-</tr>
-</table>
 
 ---
 
