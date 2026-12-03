@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=750&lines=Cybersecurity+Practitioner;Web+Application+Security+%26+Research;Network+%26+Infrastructure+Security;Digital+Trust+%26+Safety;Breaking+Down+Complex+Security+Problems." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=750&lines=Cybersecurity+Practitioner;Web+Application+Security+%26+Research;Network+%26+Infrastructure+Security;AI+Security+%26+Red+Teaming;Digital+Trust+%26+Safety;Breaking+Down+Complex+Security+Problems." />
 
 <br/><br/>
 
@@ -24,9 +24,9 @@
 
 ## ABOUT ME
 
-**Cybersecurity Practitioner | Vulnerability Research | Digital Trust & Safety**
+**Cybersecurity Practitioner | Vulnerability Research | AI Security | Digital Trust & Safety**
 
-I am a cybersecurity practitioner with hands-on experience across web application security, network infrastructure, vulnerability assessment, digital investigations, and online safety.
+I am a cybersecurity practitioner with hands-on experience across web application security, network infrastructure, vulnerability assessment, AI security testing, digital investigations, and online safety.
 
 My technical journey started at an early age through programming and hosting Minecraft servers, followed by system administration, troubleshooting, and security research.
 
@@ -168,6 +168,57 @@ I enjoy understanding how systems work, identifying weaknesses, investigating su
 </td>
 </tr>
 </table>
+
+---
+
+<div align="center">
+
+## AI SECURITY & RED TEAMING
+
+<sub>LLM SAFETY EVALUATION · ADVERSARIAL TESTING · RESPONSIBLE DISCLOSURE</sub>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/CHATGPT-2022%20→%202025-10A37F?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/GEMINI-2023%20→%202026-4285F4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DEEPSEEK-2023%20→%202026-4D6BFE?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CLAUDE-2024%20→%202025-D97757?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/KIMI-2025%20→%202026-8B7CFF?style=for-the-badge"/>
+
+<br/><br/>
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ADVERSARIAL TESTING
+
+- LLM safety and guardrail evaluation
+- Prompt injection testing
+- System prompt robustness testing
+- Cross-model security comparison
+- Long-term testing across model versions
+
+</td>
+<td width="50%" valign="top">
+
+### DISCLOSURE & PROGRAMS
+
+- Bug bounty program participation
+- Responsible disclosure to AI vendors
+- Findings reported directly to companies
+- Trust & Safety perspective on AI misuse
+- Online harm and abuse prevention
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+<sub>Testing conducted through bug bounty programs and responsible disclosure channels.</sub>
+</div>
 
 ---
 
